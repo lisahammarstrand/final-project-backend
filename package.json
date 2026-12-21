@@ -18,7 +18,7 @@
     "cors": "^2.8.5",
     "express": "^5.2.0",
     "mongoose": "^9.13.3",
-    "nodemon": "^2.0.20"
+    "nodemon": "^3.1.14"
   },
   "devDependencies": {
     "eslint": "^9.32.0",
